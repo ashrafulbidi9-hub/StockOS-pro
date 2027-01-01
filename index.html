@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>StockOS Pro — সম্পূর্ণ গাইড ও পোর্টাল নির্দেশিকা</title>
+    <title>StockOS Pro — 4-in-1 Guide & Safety Portal</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         /* =========================================================
@@ -81,38 +81,47 @@
             color: #0f172a;
             box-shadow: 0 4px 14px rgba(56, 189, 248, 0.35);
         }
+
+        .guide-tab-btn-1-f.active-pro {
+            background: linear-gradient(135deg, #c084fc, #a855f7);
+            color: #ffffff;
+            box-shadow: 0 4px 14px rgba(168, 85, 247, 0.35);
+        }
     </style>
 </head>
 <body class="pb-10">
 
     <!-- =========================================================================
-         guide-2-a: STICKY HEADER & TOP SWIPE NAVIGATION BUTTONS
+         guide-2-a: STICKY HEADER & TOP 4-BUTTON SWIPE NAVIGATION
     ========================================================================== -->
-    <header class="sticky top-0 z-50 bg-[#050f24]/92 backdrop-blur-md border-b border-white/12 px-3 pt-3 pb-2.5">
+    <header class="sticky top-0 z-50 bg-[#050f24]/92 backdrop-blur-md border-b border-white/12 px-2.5 pt-3 pb-2.5">
         <div class="max-w-lg mx-auto space-y-2.5">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2 min-w-0">
-                    <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-amber-400 via-emerald-400 to-sky-400 flex items-center justify-center text-slate-950 font-black text-base shrink-0 shadow-lg">
+                    <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-amber-400 via-emerald-400 to-purple-400 flex items-center justify-center text-slate-950 font-black text-base shrink-0 shadow-lg">
                         S
                     </div>
                     <div class="min-w-0 leading-tight">
-                        <h1 class="text-sm font-black text-white truncate">StockOS Pro — গাইড পোর্টাল</h1>
-                        <p class="text-[10px] text-white/65 truncate">বাটনে ট্যাপ করুন অথবা ডানে-বামে স্ক্রল করুন ⇄</p>
+                        <h1 class="text-sm font-black text-white truncate">StockOS Pro — Guide Portal</h1>
+                        <p class="text-[10px] text-white/65 truncate">ট্যাপ করুন অথবা ডানে-বামে স্ক্রল করুন ⇄</p>
                     </div>
                 </div>
-                <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] font-black text-yellow-200 shrink-0">3-in-1</span>
+                <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] font-black text-purple-200 shrink-0">4-in-1</span>
             </div>
 
             <!-- Cross-reference: linked to guideScrollToTab() in guide-3-c -->
-            <div class="grid grid-cols-3 gap-1.5 bg-black/35 p-1 rounded-2xl border border-white/10">
-                <button type="button" id="guide-btn-0" onclick="guideScrollToTab(0)" class="guide-tab-btn-1-f active-agent py-2 rounded-xl text-[11px] font-black flex items-center justify-center gap-1">
+            <div class="grid grid-cols-4 gap-1 bg-black/35 p-1 rounded-2xl border border-white/10">
+                <button type="button" id="guide-btn-0" onclick="guideScrollToTab(0)" class="guide-tab-btn-1-f active-agent py-2 rounded-xl text-[10px] font-black flex items-center justify-center gap-1">
                     <span>🤝</span><span>এজেন্ট</span>
                 </button>
-                <button type="button" id="guide-btn-1" onclick="guideScrollToTab(1)" class="guide-tab-btn-1-f py-2 rounded-xl text-[11px] font-black flex items-center justify-center gap-1">
+                <button type="button" id="guide-btn-1" onclick="guideScrollToTab(1)" class="guide-tab-btn-1-f py-2 rounded-xl text-[10px] font-black flex items-center justify-center gap-1">
                     <span>🏬</span><span>ম্যানেজার</span>
                 </button>
-                <button type="button" id="guide-btn-2" onclick="guideScrollToTab(2)" class="guide-tab-btn-1-f py-2 rounded-xl text-[11px] font-black flex items-center justify-center gap-1">
+                <button type="button" id="guide-btn-2" onclick="guideScrollToTab(2)" class="guide-tab-btn-1-f py-2 rounded-xl text-[10px] font-black flex items-center justify-center gap-1">
                     <span>🧑‍💼</span><span>স্টাফ</span>
+                </button>
+                <button type="button" id="guide-btn-3" onclick="guideScrollToTab(3)" class="guide-tab-btn-1-f py-2 rounded-xl text-[10px] font-black flex items-center justify-center gap-1">
+                    <span>🛡️</span><span>Pro</span>
                 </button>
             </div>
         </div>
@@ -121,7 +130,7 @@
 
 
     <!-- =========================================================================
-         guide-2-b: HORIZONTAL SWIPEABLE CONTENT WRAPPER
+         guide-2-b: HORIZONTAL SWIPEABLE CONTENT WRAPPER (4 SLIDES)
     ========================================================================== -->
     <main id="guide-slider-2-b" class="guide-swipe-container-1-d max-w-lg mx-auto">
 
@@ -130,7 +139,7 @@
             <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-amber-300/35">
                 <div class="flex items-center justify-between gap-2">
                     <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black">AGENT PARTNER</span>
-                    <span class="text-[10px] text-amber-200 font-bold">পৃষ্ঠা ১ / ৩</span>
+                    <span class="text-[10px] text-amber-200 font-bold">পৃষ্ঠা ১ / ৪</span>
                 </div>
                 <h2 class="text-base font-black text-amber-300">Agent Partner গাইড ও Verified Card</h2>
                 <p class="text-xs text-white/80 leading-relaxed">
@@ -203,7 +212,7 @@
             <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-emerald-300/35">
                 <div class="flex items-center justify-between gap-2">
                     <span class="px-2.5 py-0.5 rounded-full bg-emerald-400 text-slate-950 text-[10px] font-black">ADMIN MANAGER</span>
-                    <span class="text-[10px] text-emerald-200 font-bold">পৃষ্ঠা ২ / ৩</span>
+                    <span class="text-[10px] text-emerald-200 font-bold">পৃষ্ঠা ২ / ৪</span>
                 </div>
                 <h2 class="text-base font-black text-emerald-300">Admin Manager গাইড ও Dedicated Phone</h2>
                 <p class="text-xs text-white/80 leading-relaxed">
@@ -250,7 +259,7 @@
             <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-sky-300/35">
                 <div class="flex items-center justify-between gap-2">
                     <span class="px-2.5 py-0.5 rounded-full bg-sky-400 text-slate-950 text-[10px] font-black">STAFF PORTAL</span>
-                    <span class="text-[10px] text-sky-200 font-bold">পৃষ্ঠা ৩ / ৩</span>
+                    <span class="text-[10px] text-sky-200 font-bold">পৃষ্ঠা ৩ / ৪</span>
                 </div>
                 <h2 class="text-base font-black text-sky-300">Staff Portal গাইড</h2>
                 <p class="text-xs text-white/80 leading-relaxed">
@@ -289,6 +298,52 @@
             </div>
         </section>
 
+
+
+        <!-- SLIDE 4: STOCKOS PRO — SAFETY, MANUAL VERIFICATION & LEDGER -->
+        <section class="guide-slide-1-e space-y-3" data-tab-index="3">
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-purple-300/40">
+                <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-purple-400 text-slate-950 text-[10px] font-black">STOCKOS PRO</span>
+                    <span class="text-[10px] text-purple-200 font-bold">পৃষ্ঠা ৪ / ৪</span>
+                </div>
+                <h2 class="text-base font-black text-purple-300">StockOS Pro — Safe Inventory & Manual Ledger</h2>
+                <p class="text-xs text-white/80 leading-relaxed">
+                    <strong>English:</strong> StockOS Pro works like a clean digital shop register &amp; barcode counter—built strictly for stock counts, expiry tracking, and manual record-keeping.<br>
+                    <strong>বাংলা:</strong> একদম কম্পিউটার বা ক্যাশ রেজিস্টারের মতো পণ্যের হিসাব রাখে; এর সাথে কোনো ব্যাংক বা বাইরের আর্থিক সংযোগ নেই।
+                </p>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-emerald-300 uppercase">🛡️ Zero Bank Link • নিরাপদ খসরা হিসাব</h3>
+                <ul class="space-y-1.5 text-xs text-white/85 leading-relaxed">
+                    <li class="guide-sub-1-c rounded-xl p-2.5">• <strong>No Bank / Statement Sync:</strong> কোনো ব্যাংক অ্যাকাউন্ট, ব্যাংক স্টেটমেন্ট বা ব্যক্তিগত ফাইন্যান্সিয়াল চ্যানেলের সাথে যুক্ত নয়।</li>
+                    <li class="guide-sub-1-c rounded-xl p-2.5">• <strong>Draft &amp; Stock Records Only:</strong> কয় পিস পণ্য আছে, কবে আপডেট হয়েছে, মেয়াদ কবে শেষ হবে এবং কয়টি বিক্রি হয়েছে—শুধু এই খসরা হিসাবই সংরক্ষিত থাকে।</li>
+                    <li class="guide-sub-1-c rounded-xl p-2.5">• <strong>Account Continuity:</strong> ভেরিফাইড সাইন-ইন ও নির্দিষ্ট প্রোফাইল কাঠামো থাকায় ব্যবহারকারীর হিসাব সুশৃঙ্খল ও আলাদা থাকে।</li>
+                </ul>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-amber-300 uppercase">🧾 Manual bKash Verification &amp; Agent Balance</h3>
+                <div class="guide-sub-1-c rounded-xl p-2.5 text-xs text-white/85 leading-relaxed">
+                    <strong>Manual Payment Flow:</strong> সাবস্ক্রিপশন পেমেন্ট (bKash-এর মাধ্যমে) অ্যাপে রেফারেন্স হিসেবে জমা হলেও ব্যালেন্স বা এজেন্ট কমিশন স্বয়ংক্রিয়ভাবে নয়, বরং <strong>সম্পূর্ণ ম্যানুয়াল যাচাইয়ের পর</strong> যুক্ত হয়।
+                </div>
+                <div class="guide-sub-1-c rounded-xl p-2.5 text-xs text-white/85 leading-relaxed">
+                    <strong>Audit Before Credit:</strong> টাকা পৌঁছানোর পর কোন এজেন্টের অধীনে কয়জন সক্রিয় ম্যানেজার কাজ করছে এবং কার হিসাব সঠিক—তা যাচাই করেই চূড়ান্ত সমন্বয় করা হয়।
+                </div>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-sky-300 uppercase">💻 Computer-Like Counter Workflow</h3>
+                <div class="grid grid-cols-2 gap-2 text-xs text-white/85">
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong>Barcode Scan</strong><br><span class="text-[11px] text-white/70">দ্রুত স্টক-ইন ও সেল কাউন্ট</span></div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong>Expiry Alert</strong><br><span class="text-[11px] text-white/70">মেয়াদোত্তীর্ণ পণ্যের নজরদারি</span></div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong>Stock Balance</strong><br><span class="text-[11px] text-white/70">বাকি পিস ও আপডেট সময়</span></div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong>Daily / Monthly Log</strong><br><span class="text-[11px] text-white/70">পরিষ্কার খসরা রিপোর্ট</span></div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
 
@@ -305,8 +360,8 @@
 
         function guideUpdateActiveButton(index) {
             window.AppState.activeGuideIndex = index;
-            const classes = ['active-agent', 'active-manager', 'active-staff'];
-            [0, 1, 2].forEach((i) => {
+            const classes = ['active-agent', 'active-manager', 'active-staff', 'active-pro'];
+            [0, 1, 2, 3].forEach((i) => {
                 const btn = document.getElementById(`guide-btn-${i}`);
                 if (!btn) return;
                 classes.forEach((cls) => btn.classList.remove(cls));
@@ -341,7 +396,7 @@
                 scrollTimer = setTimeout(() => {
                     const width = slider.clientWidth || 1;
                     const idx = Math.round(slider.scrollLeft / width);
-                    const safeIdx = Math.max(0, Math.min(2, idx));
+                    const safeIdx = Math.max(0, Math.min(3, idx));
                     guideUpdateActiveButton(safeIdx);
                 }, 40);
             });
