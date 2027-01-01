@@ -1,113 +1,358 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stock OS Pro — Download &amp; Info</title>
-  <style>
-    :root {
-      --sky-light: #e0f7ff;
-      --sky-mid: #7dd3fc;
-      --sky-deep: #0284c7;
-      --ink: #0f172a;
-      --muted: #334155;
-      --surface: rgba(255, 255, 255, 0.92);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      color: var(--ink);
-      background: linear-gradient(160deg, var(--sky-light) 0%, var(--sky-mid) 52%, var(--sky-deep) 100%);
-      min-height: 100vh;
-      padding: 20px 14px 48px;
-    }
-    .container { max-width: 820px; margin: 0 auto; }
-    .hero, .card, .box {
-      background: var(--surface);
-      border-radius: 18px;
-      padding: 18px;
-      box-shadow: 0 10px 28px rgba(2, 132, 199, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.75);
-    }
-    h1 { margin: 0 0 6px; font-size: 28px; color: #0c4a6e; }
-    .subtitle { margin: 0 0 12px; color: var(--muted); font-weight: 600; }
-    .alert {
-      background: #e0f2fe;
-      border-left: 4px solid #0369a1;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 14px;
-      line-height: 1.55;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
-    }
-    .card h2 { margin: 0 0 6px; font-size: 18px; color: #0369a1; }
-    .card p { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      color: #fff;
-      font-weight: 700;
-      font-size: 14px;
-      padding: 10px 14px;
-      border-radius: 10px;
-      background: linear-gradient(90deg, #0284c7, #0ea5e9);
-    }
-    .box { margin-top: 14px; }
-    .box h3 { margin: 0 0 8px; color: #0c4a6e; }
-    ul { margin: 0; padding-left: 18px; line-height: 1.7; font-size: 14px; }
-    .footer {
-      text-align: center;
-      margin-top: 20px;
-      font-size: 13px;
-      color: #f8fafc;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>StockOS Pro — সম্পূর্ণ গাইড ও পোর্টাল নির্দেশিকা</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* =========================================================
+           guide-1-a: APP-LIKE SWIPEABLE GLASSMORPHISM STYLING
+        ========================================================= */
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #0e2a5c 0%, #06132b 48%, #030a18 100%);
+            color: #ffffff;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .guide-card-1-b {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.04) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+        }
+
+        .guide-sub-1-c {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+        }
+
+        .guide-swipe-container-1-d {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+
+        .guide-swipe-container-1-d::-webkit-scrollbar {
+            display: none;
+        }
+
+        .guide-slide-1-e {
+            flex: 0 0 100%;
+            width: 100%;
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+            padding: 14px 14px 36px 14px;
+        }
+
+        .guide-tab-btn-1-f {
+            color: rgba(255, 255, 255, 0.65);
+            transition: all 0.25s ease;
+        }
+
+        .guide-tab-btn-1-f.active-agent {
+            background: linear-gradient(135deg, #facc15, #f59e0b);
+            color: #0f172a;
+            box-shadow: 0 4px 14px rgba(250, 204, 21, 0.35);
+        }
+
+        .guide-tab-btn-1-f.active-manager {
+            background: linear-gradient(135deg, #34d399, #10b981);
+            color: #0f172a;
+            box-shadow: 0 4px 14px rgba(52, 211, 153, 0.35);
+        }
+
+        .guide-tab-btn-1-f.active-staff {
+            background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+            color: #0f172a;
+            box-shadow: 0 4px 14px rgba(56, 189, 248, 0.35);
+        }
+    </style>
 </head>
-<body>
-  <div class="container">
-    <section class="hero">
-      <h1>Stock OS Pro</h1>
-      <p class="subtitle">Enterprise Inventory &amp; Workforce Management</p>
-      <div class="alert">
-        বর্তমানে Google Play Store-এ প্রকাশিত নয়। স্বতন্ত্র অনলাইন প্রকল্প—উৎস যাচাই করে নিজ সম্মতিতে APK ইনস্টল করুন।
-      </div>
+<body class="pb-10">
 
-      <div class="grid">
-        <div class="card">
-          <h2>Agent App</h2>
-          <p>এজেন্ট ও ডিস্ট্রিবিউশন হিসাবের জন্য।</p>
-          <a class="btn" href="https://github.com/ashrafulbidi9-hub/StockOS-pro/releases">Releases ডাউনলোড</a>
-        </div>
-        <div class="card">
-          <h2>Manager App</h2>
-          <p>শাখা, স্টক ও কর্মচারী তদারকির জন্য।</p>
-          <a class="btn" href="https://github.com/ashrafulbidi9-hub/StockOS-pro/releases">Releases ডাউনলোড</a>
-        </div>
-        <div class="card">
-          <h2>Staff App</h2>
-          <p>দৈনন্দিন এন্ট্রি, স্ক্যান ও রিটার্নের জন্য।</p>
-          <a class="btn" href="https://github.com/ashrafulbidi9-hub/StockOS-pro/releases">Releases ডাউনলোড</a>
-        </div>
-      </div>
-    </section>
+    <!-- =========================================================================
+         guide-2-a: STICKY HEADER & TOP SWIPE NAVIGATION BUTTONS
+    ========================================================================== -->
+    <header class="sticky top-0 z-50 bg-[#050f24]/92 backdrop-blur-md border-b border-white/12 px-3 pt-3 pb-2.5">
+        <div class="max-w-lg mx-auto space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                    <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-amber-400 via-emerald-400 to-sky-400 flex items-center justify-center text-slate-950 font-black text-base shrink-0 shadow-lg">
+                        S
+                    </div>
+                    <div class="min-w-0 leading-tight">
+                        <h1 class="text-sm font-black text-white truncate">StockOS Pro — গাইড পোর্টাল</h1>
+                        <p class="text-[10px] text-white/65 truncate">বাটনে ট্যাপ করুন অথবা ডানে-বামে স্ক্রল করুন ⇄</p>
+                    </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] font-black text-yellow-200 shrink-0">3-in-1</span>
+            </div>
 
-    <section class="box">
-      <h3>ভিডিও গাইড ও মূল তথ্য</h3>
-      <ul>
-        <li>ইনস্টল ও ব্যবহারের ভিডিও: পরে এখানে আপনার YouTube বা ডেমো লিংক বসিয়ে দিন।</li>
-        <li>মাসিক সার্ভিস চার্জ: <strong>৩০০ টাকা</strong> (বিকাশ যাচাই ও অনুমোদন সাপেক্ষে)।</li>
-        <li>এটি কোনো ব্যাংকিং বা অর্থ স্থানান্তরের অ্যাপ নয়; কোনো ব্যাংক অ্যাকাউন্ট যুক্ত নেই।</li>
-        <li>যোগাযোগ ও সাপোর্ট: পরে এখানে আপনার অফিসিয়াল নম্বর বসিয়ে দিন।</li>
-      </ul>
-    </section>
+            <!-- Cross-reference: linked to guideScrollToTab() in guide-3-c -->
+            <div class="grid grid-cols-3 gap-1.5 bg-black/35 p-1 rounded-2xl border border-white/10">
+                <button type="button" id="guide-btn-0" onclick="guideScrollToTab(0)" class="guide-tab-btn-1-f active-agent py-2 rounded-xl text-[11px] font-black flex items-center justify-center gap-1">
+                    <span>🤝</span><span>এজেন্ট</span>
+                </button>
+                <button type="button" id="guide-btn-1" onclick="guideScrollToTab(1)" class="guide-tab-btn-1-f py-2 rounded-xl text-[11px] font-black flex items-center justify-center gap-1">
+                    <span>🏬</span><span>ম্যানেজার</span>
+                </button>
+                <button type="button" id="guide-btn-2" onclick="guideScrollToTab(2)" class="guide-tab-btn-1-f py-2 rounded-xl text-[11px] font-black flex items-center justify-center gap-1">
+                    <span>🧑‍💼</span><span>স্টাফ</span>
+                </button>
+            </div>
+        </div>
+    </header>
 
-    <div class="footer">Stock OS Pro Independent Developer Initiative</div>
-  </div>
+
+
+    <!-- =========================================================================
+         guide-2-b: HORIZONTAL SWIPEABLE CONTENT WRAPPER
+    ========================================================================== -->
+    <main id="guide-slider-2-b" class="guide-swipe-container-1-d max-w-lg mx-auto">
+
+        <!-- SLIDE 1: AGENT PARTNER GUIDE -->
+        <section class="guide-slide-1-e space-y-3" data-tab-index="0">
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-amber-300/35">
+                <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black">AGENT PARTNER</span>
+                    <span class="text-[10px] text-amber-200 font-bold">পৃষ্ঠা ১ / ৩</span>
+                </div>
+                <h2 class="text-base font-black text-amber-300">Agent Partner গাইড ও Verified Card</h2>
+                <p class="text-xs text-white/80 leading-relaxed">
+                    এটি StockOS Pro-এর Agent Partner পোর্টালের সাধারণ নির্দেশিকা। এজেন্টের মূল দায়িত্ব হলো নতুন শপ ম্যানেজারদের প্ল্যাটফর্মে যুক্ত করা, নিজের রেফারেল নেটওয়ার্ক বাড়ানো এবং স্বচ্ছ হিসাব অনুযায়ী কমিশন ও উইথড্র পরিচালনা করা।
+                </p>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2.5">
+                <h3 class="text-xs font-black text-emerald-300 uppercase">💰 ২. বোনাস ও আয় কাঠামো</h3>
+                <div class="space-y-1.5 text-xs text-white/85">
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-amber-300">জয়েনিং বোনাস:</strong> রেফারেল কোড ব্যবহার করে নতুন ম্যানেজার যুক্ত হলে <strong>৳৫০</strong> কমিশন হিসাব যুক্ত হয়।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-emerald-300">মাসিক রিনিউয়াল বোনাস:</strong> যুক্ত ম্যানেজার প্রতি মাসে রিনিউ করলে <strong>৳৫০</strong> বোনাস (ডুপ্লিকেট এড়াতে ইউনিক আইডি দিয়ে যাচাই হয়)।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-sky-300">লাইভ হিসাব:</strong> Available Balance, Total Earned, Withdrawn এবং My Managers সংখ্যা আলাদাভাবে দেখা যায়।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-yellow-200">উইথড্র সুবিধা:</strong> bKash, Nagad, Rocket বা Bank-এ অনুরোধ পাঠানো যায়; মাস শেষে পুরো ব্যালেন্স এক ক্লিকে বসানোর সুবিধা আছে।</div>
+                </div>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2.5">
+                <h3 class="text-xs font-black text-sky-300 uppercase">🚀 ৩. ধাপে ধাপে অ্যাকাউন্ট খোলা ও অনুমোদন</h3>
+                <ol class="list-decimal list-inside space-y-1.5 text-xs text-white/85 leading-relaxed">
+                    <li>ব্রাউজার থেকে Agent Panel খোলো (ইন্টারনেট চালু থাকতে হবে)।</li>
+                    <li>গুগল ভেরিফিকেশন সম্পন্ন করো।</li>
+                    <li>নাম, মোবাইল নম্বর, প্রোফাইল ছবি (DP) এবং <strong>Division/District → Zila/Upazila → Village/Town/Area</strong> পূরণ করো।</li>
+                    <li>অনুমোদনের জন্য রিকোয়েস্ট পাঠাও; সিস্টেম স্বয়ংক্রিয়ভাবে <strong>Agent Code (AGT-...)</strong> ও <strong>Referral Code (REF-...)</strong> তৈরি করবে।</li>
+                    <li>Pending থাকলে স্ট্যাটাস যাচাই করো; অনুমোদন পেলেই ড্যাশবোর্ড খুলবে।</li>
+                </ol>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2.5 border border-emerald-300/40">
+                <h3 class="text-xs font-black text-amber-300 uppercase">🪪 ৪. ভেরিফাইড এজেন্ট কার্ড (Agent ID Card System)</h3>
+                <p class="text-xs text-white/85 leading-relaxed">
+                    প্রতিটি অনুমোদিত ও ভেরিফাইড এজেন্টকে একটি ডিজিটাল পরিচয়পত্র (Agent Card) দেওয়া হবে, যা প্রোফাইল থেকে দেখা ও প্রিন্ট/সেভ করা যাবে।
+                </p>
+                <div class="guide-sub-1-c rounded-2xl p-3 space-y-1 text-xs text-white/85">
+                    <p class="font-bold text-emerald-300">কার্ডে যা থাকবে:</p>
+                    <p>• Verified Agent ব্যাজ ও অনুমোদনের অবস্থা</p>
+                    <p>• এজেন্টের ছবি (DP), পূর্ণ নাম ও নির্ধারিত এলাকা/টেরিটরি</p>
+                    <p>• Agent Code (AGT-...) ও Referral Code (REF-...)</p>
+                    <p>• ইস্যু/ভেরিফিকেশন স্ট্যাটাস ও ভিজ্যুয়াল ভেরিফিকেশন কোড/QR (ঐচ্ছিক)</p>
+                </div>
+                <p class="text-[11px] text-amber-200 leading-relaxed">
+                    <strong>উপকারিতা:</strong> শপ ম্যানেজারদের সামনে পরিচয় প্রমাণ করা সহজ হয়, ভুয়া পরিচয় ঠেকায় এবং ব্র্যান্ডের বিশ্বাসযোগ্যতা বাড়ে।<br>
+                    <strong>নিয়ম:</strong> অনুমোদন বাতিল বা স্থগিত হলে কার্ডটি Inactive/Revoked হিসেবে গণ্য হবে।
+                </p>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-yellow-200 uppercase">📱 ৫. ৫টি প্রধান ট্যাব</h3>
+                <div class="grid grid-cols-1 gap-1.5 text-xs text-white/85">
+                    <div class="guide-sub-1-c rounded-xl p-2"><strong>Home:</strong> ব্যালেন্স, নেটওয়ার্ক রিচ কাউন্টার, রেফারেল কোড কপি ও উইথড্র শর্টকাট।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2"><strong>Managers:</strong> যুক্ত ম্যানেজারদের তালিকা, সার্চ ও বোনাস স্ট্যাটাস।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2"><strong>Ledger:</strong> জয়েন ও রিনিউয়াল কমিশনের সময়ভিত্তিক ইতিহাস।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2"><strong>Withdraw:</strong> পেমেন্ট মাধ্যম, পরিমাণ, নম্বর ও নোট দিয়ে অনুরোধ ও স্ট্যাটাস ট্র্যাকিং।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2"><strong>Profile:</strong> তথ্য, এলাকা, অনুমোদনের অবস্থা, Agent Card প্রিভিউ/ডাউনলোড ও লগআউট।</div>
+                </div>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2 text-xs text-white/85">
+                <h3 class="text-xs font-black text-rose-300 uppercase">⚖️ ৬. নিয়ম, উপকারিতা ও সমাধান</h3>
+                <p><strong>নিয়ম:</strong> অফলাইনে কাজ স্থগিত থাকে, সঠিক নম্বর ও ব্যালেন্সের মধ্যে উইথড্র করতে হয়, তথ্য গোপনীয়তা বজায় থাকে।</p>
+                <p><strong>উপকারিতা:</strong> স্বচ্ছ হিসাব, দ্রুত অনবোর্ডিং, এলাকাভিত্তিক নিয়ন্ত্রণ ও বিশ্বাসযোগ্য পরিচয়।</p>
+                <p><strong>সমাধান:</strong> লগইন না হলে সংযোগ/পপ-আপ দেখো, Pending থাকলে স্ট্যাটাস রিফ্রেশ করো, উইথড্র না গেলে পরিমাণ ও নম্বর যাচাই করো।</p>
+            </div>
+        </section>
+
+
+
+        <!-- SLIDE 2: ADMIN MANAGER GUIDE -->
+        <section class="guide-slide-1-e space-y-3" data-tab-index="1">
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-emerald-300/35">
+                <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-400 text-slate-950 text-[10px] font-black">ADMIN MANAGER</span>
+                    <span class="text-[10px] text-emerald-200 font-bold">পৃষ্ঠা ২ / ৩</span>
+                </div>
+                <h2 class="text-base font-black text-emerald-300">Admin Manager গাইড ও Dedicated Phone</h2>
+                <p class="text-xs text-white/80 leading-relaxed">
+                    দোকান মালিক বা ম্যানেজারের জন্য StockOS Pro Manager প্যানেলের পূর্ণাঙ্গ নির্দেশিকা। এটি একটি সহজ, দ্রুত ও সম্পূর্ণ মোবাইল-বান্ধব স্টক ব্যবস্থাপনা সিস্টেম।
+                </p>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-amber-300 uppercase">🏦 ১. পরিচিতি ও স্বতন্ত্র ইনভেন্টরি ঘোষণা</h3>
+                <ul class="space-y-1.5 text-xs text-white/85 leading-relaxed">
+                    <li class="guide-sub-1-c rounded-xl p-2.5">• এটি শুধু একটি <strong>ইনভেন্টরি ও স্টক হিসাব ব্যবস্থাপনা প্যানেল</strong>।</li>
+                    <li class="guide-sub-1-c rounded-xl p-2.5">• এর সাথে কোনো ব্যাংক অ্যাকাউন্ট, ব্যাংক স্টেটমেন্ট বা বাইরের ফাইন্যান্সিয়াল লেজারের সংযোগ নেই।</li>
+                    <li class="guide-sub-1-c rounded-xl p-2.5">• সাবস্ক্রিপশন (<strong>৫ দিনের ফ্রি ট্রায়াল</strong> শেষে <strong>মাসিক ৳৩০০</strong>) রিনিউয়ালের জন্য নির্ধারিত নম্বরে পেমেন্ট করে লাস্ট ৪ ডিজিট সাবমিট করতে হয়।</li>
+                </ul>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-sky-300 uppercase">📱 ২. আলাদা ফোনে ব্যবহারের সুবিধা ও শর্ত</h3>
+                <div class="guide-sub-1-c rounded-xl p-2.5 text-xs text-white/85">
+                    <strong class="text-emerald-300">সুবিধা:</strong> স্ক্যানার, ক্যামেরা ও স্টক-আউট দ্রুত হয়; ব্যক্তিগত নোটিফিকেশনে কাজ ব্যাহত হয় না; ভুল এন্ট্রির ঝুঁকি কমে।
+                </div>
+                <div class="guide-sub-1-c rounded-xl p-2.5 text-xs text-white/85">
+                    <strong class="text-amber-300">শর্ত:</strong> লাইভ আপডেটের জন্য ইন্টারনেট প্রয়োজন; ডিভাইস হারালে অ্যাকাউন্ট নিরাপত্তা নিশ্চিত করতে হবে।
+                </div>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-yellow-200 uppercase">🧩 ৩. মূল মডিউল ও ফাংশন</h3>
+                <div class="space-y-1.5 text-xs text-white/85">
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-emerald-300">Store:</strong> মোট স্টক ভ্যালু, SKU/Unit/Low-Stock কাউন্ট, সার্চ, All/Low/Expiring ফিল্টার, ম্যানুয়াল Stock Out/Return ও অটো স্ক্যান -1।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-amber-300">Add:</strong> SKU/বারকোড স্ক্যান, মূল্য, মেয়াদ, পরিমাণ, Low Alert সীমা ও লাইভ ক্যামেরা/গ্যালারি থেকে লো-রেজ ছবি সংরক্ষণ।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-sky-300">Staff:</strong> জয়েন রিকোয়েস্ট অনুমোদন/বাতিল, স্টাফ যুক্ত/রিলিজ, Sell/Restock পারমিশন, STFREF কোড কপি, % কমিশন অফার এবং All/Single স্টাফ চ্যাট।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-purple-300">History:</strong> ২৪ ঘণ্টা লাইভ, Daily ও Monthly ফোল্ডার ভিউ, স্টাফ কমিশন সারাংশ ও CSV এক্সপোর্ট।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-yellow-200">Profile & Plan:</strong> প্রোফাইল তথ্য, অটো MGR কোড, লিংকড এজেন্ট রেফারেল, কাউন্টডাউন টাইমার ও পেমেন্ট মোডাল।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2.5"><strong class="text-rose-300">অডিও ফিডব্যাক:</strong> স্টক-ইন, স্ক্যান-আউট, সেল কনফার্ম, রিটার্ন ও এরর সাউন্ড সতর্কতা।</div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- SLIDE 3: STAFF PORTAL GUIDE -->
+        <section class="guide-slide-1-e space-y-3" data-tab-index="2">
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2 border-sky-300/35">
+                <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-sky-400 text-slate-950 text-[10px] font-black">STAFF PORTAL</span>
+                    <span class="text-[10px] text-sky-200 font-bold">পৃষ্ঠা ৩ / ৩</span>
+                </div>
+                <h2 class="text-base font-black text-sky-300">Staff Portal গাইড</h2>
+                <p class="text-xs text-white/80 leading-relaxed">
+                    দোকানের স্টাফদের জন্য নির্ধারিত সেলস, রিস্টক (অনুমতি সাপেক্ষ), চ্যাট ও কমিশন ট্র্যাকিং পোর্টাল। এটি একটি স্বতন্ত্র ইনভেন্টরি ওয়ার্কস্পেস; কোনো ব্যাংক অ্যাকাউন্ট বা স্টেটমেন্টের সাথে সংযোগ নেই।
+                </p>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-emerald-300 uppercase">🧭 ২. ধাপে ধাপে শুরু করার নিয়ম</h3>
+                <ol class="list-decimal list-inside space-y-1.5 text-xs text-white/85 leading-relaxed">
+                    <li>গুগল ভেরিফিকেশন সম্পন্ন করো।</li>
+                    <li>নাম, মোবাইল নম্বর, DP এবং <strong>Division → District → Town/Upazila/Area</strong> পূরণ করে অটো <strong>STF</strong> কোড তৈরি করো।</li>
+                    <li>ফ্রি বা Unlinked থাকলে ম্যানেজারের <strong>STFREF</strong> কোড দিয়ে Join রিকোয়েস্ট পাঠাও।</li>
+                    <li>ম্যানেজার অনুমোদন করলে <strong>Store, Restock (অনুমতি থাকলে), Chat, Log ও Profile</strong> ট্যাব চালু হবে।</li>
+                </ol>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-amber-300 uppercase">🛠️ ৩. স্টাফের কাজ ও উপযুক্ত ক্যাটাগরি</h3>
+                <div class="guide-sub-1-c rounded-xl p-2.5 text-xs text-white/85 leading-relaxed">
+                    <strong class="text-sky-300">কাজ:</strong> SKU/নাম সার্চ, ম্যানুয়াল Out -1 ও Return, বারকোড স্ক্যানে অটো -1, অনুমতি পেলে রিস্টক ও ক্যামেরা/গ্যালারি ছবি, কমিশন অফার Accept ও টিম চ্যাট।
+                </div>
+                <div class="guide-sub-1-c rounded-xl p-2.5 text-xs text-white/85 leading-relaxed">
+                    <strong class="text-emerald-300">উপযুক্ত ক্যাটাগরি:</strong> গ্রোসারি, কসমেটিকস, ফার্মেসি স্টক, ইলেকট্রনিক্স/অ্যাক্সেসরিজ, ফ্যাশন ও ফুটওয়্যার।
+                </div>
+            </div>
+
+            <div class="guide-card-1-b rounded-3xl p-4 space-y-2">
+                <h3 class="text-xs font-black text-yellow-200 uppercase">🔒 ৪. সুবিধা ও নিরাপত্তা</h3>
+                <div class="space-y-1.5 text-xs text-white/85">
+                    <div class="guide-sub-1-c rounded-xl p-2">• <strong>মাস্কড ম্যানেজার লক:</strong> যুক্ত হওয়ার পর প্রোফাইলে কোড গোপন ও নিরাপদ থাকে।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2">• <strong>আলাদা Commission Ledger:</strong> নিজের বিক্রির % কমিশন আলাদাভাবে দেখা যায়।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2">• <strong>দ্রুত অ্যালার্ট:</strong> Low Stock পালস অ্যালার্ট ও সাউন্ড ফিডব্যাক পাওয়া যায়।</div>
+                    <div class="guide-sub-1-c rounded-xl p-2">• <strong>ফ্লেক্সিবিলিটি:</strong> ম্যানেজার রিলিজ করলে অন্য শপে যুক্ত হওয়ার স্বাধীনতা থাকে।</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================================================
+         guide-3-c: SWIPE & BUTTON SYNC JAVASCRIPT
+    ========================================================================== -->
+    <script>
+        window.AppState = {
+            activeGuideIndex: 0
+        };
+
+
+
+        function guideUpdateActiveButton(index) {
+            window.AppState.activeGuideIndex = index;
+            const classes = ['active-agent', 'active-manager', 'active-staff'];
+            [0, 1, 2].forEach((i) => {
+                const btn = document.getElementById(`guide-btn-${i}`);
+                if (!btn) return;
+                classes.forEach((cls) => btn.classList.remove(cls));
+                if (i === index) {
+                    btn.classList.add(classes[i]);
+                }
+            });
+        }
+
+
+
+        function guideScrollToTab(index) {
+            const slider = document.getElementById('guide-slider-2-b');
+            if (!slider) return;
+            const targetLeft = index * slider.clientWidth;
+            slider.scrollTo({
+                left: targetLeft,
+                behavior: 'smooth'
+            });
+            guideUpdateActiveButton(index);
+        }
+
+
+
+        function guideBindSwipeListener() {
+            const slider = document.getElementById('guide-slider-2-b');
+            if (!slider) return;
+            let scrollTimer = null;
+
+            slider.addEventListener('scroll', () => {
+                if (scrollTimer) clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(() => {
+                    const width = slider.clientWidth || 1;
+                    const idx = Math.round(slider.scrollLeft / width);
+                    const safeIdx = Math.max(0, Math.min(2, idx));
+                    guideUpdateActiveButton(safeIdx);
+                }, 40);
+            });
+        }
+
+
+
+        window.addEventListener('DOMContentLoaded', () => {
+            guideBindSwipeListener();
+            guideUpdateActiveButton(0);
+        });
+    </script>
 </body>
 </html>
